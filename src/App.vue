@@ -1,7 +1,7 @@
 <script setup>
-import { computed } from 'vue'
-import { RouterLink, RouterView } from 'vue-router'
 import { useRegisterSW } from 'virtual:pwa-register/vue'
+import { computed } from 'vue'
+import { RouterView } from 'vue-router'
 
 const {
   needRefresh: updateAvailable,
@@ -11,9 +11,7 @@ const {
   immediate: true,
 })
 
-const showPwaNotice = computed(
-  () => updateAvailable.value || appOfflineReady.value,
-)
+const showPwaNotice = computed(() => updateAvailable.value || appOfflineReady.value)
 
 const closePwaNotice = () => {
   updateAvailable.value = false
@@ -28,16 +26,16 @@ const applyUpdate = async () => {
 <template>
   <div class="min-h-screen bg-slate-50 text-slate-900">
     <header class="border-b border-slate-200 bg-white">
-      <div class="mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-4">
-        <h1 class="text-lg font-semibold">照片編輯工具</h1>
-        <nav class="flex items-center gap-4 text-sm">
-          <RouterLink to="/" class="transition hover:text-sky-600">Home</RouterLink>
-          <RouterLink to="/about" class="transition hover:text-sky-600">About</RouterLink>
-        </nav>
+      <div class="mx-auto flex w-full items-center justify-between px-4 py-4">
+        <h1 class="text-lg font-semibold">照片壓縮工具</h1>
+        <span class="rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-600">PWA</span>
       </div>
     </header>
-    <main class="mx-auto w-full max-w-5xl px-4 py-8">
-      <RouterView />
+
+    <main class="w-full px-4 py-6">
+      <div class="mx-auto flex w-full justify-center">
+        <RouterView />
+      </div>
     </main>
 
     <div
