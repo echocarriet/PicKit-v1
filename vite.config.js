@@ -9,8 +9,11 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const isDev = mode === 'development'
+  const isGithubPages = mode === 'production'
+  const base = isGithubPages ? '/PicKit-v1/' : '/'
 
   return {
+    base,
     plugins: [
       vue(),
       isDev && vueDevTools(),
@@ -25,10 +28,10 @@ export default defineConfig(({ mode }) => {
           theme_color: '#0f172a',
           background_color: '#ffffff',
           display: 'standalone',
-          start_url: '/',
+          start_url: base,
           icons: [
             {
-              src: '/pwa-icon.svg',
+              src: `${base}pwa-icon.svg`,
               sizes: 'any',
               type: 'image/svg+xml',
               purpose: 'any',
@@ -36,7 +39,7 @@ export default defineConfig(({ mode }) => {
           ],
         },
         workbox: {
-          navigateFallback: '/offline.html',
+          navigateFallback: `${base}offline.html`,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,webp}'],
         },
       }),

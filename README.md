@@ -46,3 +46,9 @@ npm run format
 
 - 需使用 HTTPS（localhost 開發環境除外）以完整啟用 PWA 功能
 - 部署後可在瀏覽器 DevTools 的 Application 分頁確認 Manifest 與 Service Worker 狀態
+
+## 部署到 GitHub Pages
+
+1. 確認 repository 名稱為 `PicKit-v1`（本專案已配置 `base: /PicKit-v1/`）。
+2. 到 GitHub repository 的 `Settings > Pages`，將 `Source` 設為 `GitHub Actions`。
+3. push 到 `main` 後，會自動觸發 `.github/workflows/deploy.yml` 並部署 `dist/`。
