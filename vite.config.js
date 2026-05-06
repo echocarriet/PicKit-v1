@@ -41,6 +41,9 @@ export default defineConfig(({ mode }) => {
         workbox: {
           navigateFallback: `${base}offline.html`,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,webp}'],
+          cleanupOutdatedCaches: true,
+          clientsClaim: true,
+          skipWaiting: true,
         },
       }),
     ].filter(Boolean),
