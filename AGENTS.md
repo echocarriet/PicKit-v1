@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## 專案概述
-照片編輯工具 — `Vue 3 + Vite 8 + Tailwind CSS v4 + PWA (Workbox)` 的前端單頁應用，主功能為客戶端本地圖片裁切、圓角處理、格式輸出（JPEG/PNG）、下載與分享。
+PicKit-v1 — `Vue 3 + Vite 8 + Tailwind CSS v4 + PWA (Workbox)` 的前端單頁應用，主功能為客戶端本地圖片裁切、圓角處理、格式輸出（JPEG/PNG）、下載與分享。
 
 ## 常用指令
 - `npm install`：安裝依賴

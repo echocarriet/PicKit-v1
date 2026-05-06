@@ -1,4 +1,9 @@
 # CHANGELOG.md
+## 2026-05-06
+- 專案命名全面統一為 `PicKit-v1`：同步更新 `package.json`/`package-lock.json` 的工程識別名稱。
+- 同步更新使用者可見名稱：`index.html`、`vite.config.js` PWA manifest、`public/manifest.webmanifest`、`public/offline.html`。
+- 同步更新文件品牌名稱：`README.md`、`docs/README.md`、`AGENTS.md`。
+
 
 ## 2026-05-06
 - 建立文件體系：`AGENTS.md`、`docs/README.md`、`docs/ARCHITECTURE.md`、`docs/DEVELOPMENT.md`、`docs/FEATURES.md`、`docs/TESTING.md`、`docs/CHANGELOG.md`。

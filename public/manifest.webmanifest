@@ -1,6 +1,6 @@
 {
-  "name": "照片編輯工具",
-  "short_name": "PhotoEdit",
+  "name": "PicKit-v1",
+  "short_name": "PicKit-v1",
   "description": "A fast photo editor built with Vue 3 and Vite.",
   "start_url": "/",
   "display": "standalone",

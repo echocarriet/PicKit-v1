@@ -1,4 +1,4 @@
-# 照片編輯工具
+# PicKit-v1
 
 使用 `Vite + Vue 3 + Tailwind CSS v4` 開發，並已啟用基礎 PWA 能力。
 

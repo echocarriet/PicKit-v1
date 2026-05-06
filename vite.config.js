@@ -19,8 +19,8 @@ export default defineConfig(({ mode }) => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico'],
         manifest: {
-          name: '照片編輯工具',
-          short_name: 'PhotoEdit',
+          name: 'PicKit-v1',
+          short_name: 'PicKit-v1',
           description: 'A fast photo editor built with Vue 3 and Vite.',
           theme_color: '#0f172a',
           background_color: '#ffffff',
