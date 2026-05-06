@@ -1,44 +1,48 @@
-# my-project
+# 照片編輯工具
 
-This template should help get you started developing with Vue 3 in Vite.
+使用 `Vite + Vue 3 + Tailwind CSS v4` 開發，並已啟用基礎 PWA 能力。
 
-## Recommended IDE Setup
+## 技術棧
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vite 8
+- Vue 3
+- Vue Router
+- Pinia
+- Tailwind CSS v4
+- vite-plugin-pwa
 
-## Recommended Browser Setup
+## 環境需求
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Node.js `^20.19.0` 或 `>=22.12.0`
 
-## Customize configuration
+## 開發指令
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+## 建置與預覽
 
-```sh
+```bash
 npm run build
+npm run preview
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Lint / Format
 
-```sh
+```bash
 npm run lint
+npm run format
 ```
+
+## PWA 行為
+
+- 會產生並註冊 Service Worker（`autoUpdate`）
+- 提供 Web App Manifest（`public/manifest.webmanifest`）
+- 離線導覽時會 fallback 到 `public/offline.html`
+
+## 部署注意
+
+- 需使用 HTTPS（localhost 開發環境除外）以完整啟用 PWA 功能
+- 部署後可在瀏覽器 DevTools 的 Application 分頁確認 Manifest 與 Service Worker 狀態
